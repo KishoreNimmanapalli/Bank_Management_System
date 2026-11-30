@@ -36,5 +36,14 @@ class BankAccount(models.Model):
 
     created_at = models.DateTimeField(auto_now_add=True)
 
+    class Meta:
+        constraints = [
+            models.CheckConstraint(
+                condition=models.Q(balance__gte=0),
+                name='account_balance_nonnegative'
+            )
+        ]
+        
     def __str__(self):
         return f"{self.account_number} - {self.customer.full_name}"
+
