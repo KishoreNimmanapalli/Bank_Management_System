@@ -1,6 +1,7 @@
 import uuid
 from django.db import transaction
 from rest_framework import serializers
+from decimal import Decimal
 
 from accounts.models import BankAccount
 from .models import Transaction
@@ -11,8 +12,8 @@ class DepositSerializer(serializers.Serializer):
     amount = serializers.DecimalField(
         max_digits=15,
         decimal_places=2,
-        min_value=0.01
-    )
+        min_value=Decimal("0.01") 
+        )
     description = serializers.CharField(
         required=False,
         allow_blank=True
@@ -76,7 +77,7 @@ class WithdrawalSerializer(serializers.Serializer):
     amount = serializers.DecimalField(
         max_digits=15,
         decimal_places=2,
-        min_value=0.01
+        min_value=Decimal("0.01")
     )
 
     description = serializers.CharField(
@@ -148,7 +149,7 @@ class TransferSerializer(serializers.Serializer):
     amount = serializers.DecimalField(
         max_digits=15,
         decimal_places=2,
-        min_value=0.01
+       min_value=Decimal("0.01")
     )
 
     description = serializers.CharField(
