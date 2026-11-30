@@ -1,0 +1,253 @@
+* {
+    box-sizing: border-box;
+}
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #101d3a, #1c3970);
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.auth-logo {
+    width: 180px;
+    height: 65px;
+    background: #173b78;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0 auto 20px;
+}
+.auth-card h1 {
+    text-align: center;
+    color: #172b4d;
+    margin-bottom: 10px;
+}
+
+.auth-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.auth-card label {
+    display: block;
+    margin: 16px 0 8px;
+    color: #26344d;
+    font-weight: 600;
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5dce8;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+}
+
+.auth-card input:focus {
+    border-color: #2456a6;
+}
+
+.auth-card button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: #173b78;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.auth-card button:hover {
+    background: #2456a6;
+}
+
+.auth-card button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.error-message {
+    background: #ffe8e8;
+    color: #b42318;
+    padding: 12px;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+    color: #666;
+}
+
+.auth-footer a {
+    color: #2456a6;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.auth-card textarea {
+    width: 100%;
+    min-height: 80px;
+    padding: 13px;
+    border: 1px solid #d5dce8;
+    border-radius: 8px;
+    outline: none;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    resize: vertical;
+}
+
+.auth-card textarea:focus {
+    border-color: #2456a6;
+}
+
+.auth-card input,
+.auth-card textarea {
+    margin-bottom: 5px;
+}
+
+/* Register Styles */
+
+
+/* ===== REGISTRATION PAGE DESIGN ===== */
+
+.register-card {
+    max-width: 760px;
+    padding: 30px 40px;
+}
+
+.register-card .auth-logo {
+    margin-bottom: 15px;
+}
+
+.register-card h1 {
+    margin-top: 5px;
+    margin-bottom: 8px;
+}
+
+.register-card .auth-subtitle {
+    margin-bottom: 22px;
+}
+
+/* Two-column form */
+
+.registration-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 22px;
+    row-gap: 12px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.form-group label {
+    margin: 5px 0 7px;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 11px 12px;
+    margin: 0;
+    border: 1px solid #d5dce8;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+.form-group input {
+    height: 44px;
+}
+
+.form-group textarea {
+    height: 65px;
+    min-height: 65px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #2456a6;
+}
+
+/* Full-width address */
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+/* Submit button */
+
+.register-submit {
+    grid-column: 1 / -1;
+    margin-top: 12px !important;
+    padding: 13px !important;
+}
+
+/* Error message */
+
+.register-error {
+    margin-bottom: 15px;
+}
+
+/* Footer */
+
+.register-card .auth-footer {
+    margin-top: 18px;
+    margin-bottom: 5px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 600px) {
+    .register-card {
+        padding: 25px 20px;
+    }
+
+    .registration-form {
+        grid-template-columns: 1fr;
+        row-gap: 10px;
+    }
+
+    .full-width,
+    .register-submit {
+        grid-column: auto;
+    }
+
+    .auth-container {
+        padding: 15px;
+        align-items: flex-start;
+    }
+}
